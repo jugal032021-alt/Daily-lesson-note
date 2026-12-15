@@ -1,0 +1,332 @@
+[
+  {
+    "passage": "Ravi and Prakash went to the children's park near their house on a sunny day. Ravi introduced Prakash as his cousin to all his friends. Guneet said, 'Tomorrow is the Lagori match. We should include Prakash in our team; he's a good runner.' Deepa agreed that he was quick. When Prakash asked about Lagori, Imran—a champion of the game—explained that seven flat stones are stacked one on the other. One team knocks down the stones with a ball, and the other team tries to rebuild the stack while avoiding the ball thrown by the opponent team.",
+    "questions": [
+      {
+        "questionNumber": 1,
+        "question": "Why did Guneet suggest including Prakash in their Lagori team?",
+        "optionA": "Because Prakash was already a champion of Lagori",
+        "optionB": "Because Prakash was a good and quick runner",
+        "optionC": "Because Prakash lived in the nearby village",
+        "optionD": "Because Prakash brought a new ball to the park",
+        "correctAnswer": "B",
+        "explanation": "ପ୍ରକାଶ ଜଣେ ଭଲ ଓ ଦ୍ରୁତ ଧାବକ (good and quick runner) ହୋଇଥିବାରୁ ଗୁନୀତ୍ ତାକୁ ଦଳରେ ସାମିଲ କରିବାକୁ ପରାମର୍ଶ ଦେଇଥିଲା।"
+      },
+      {
+        "questionNumber": 2,
+        "question": "What does the word 'introduce' mean in the sentence 'Ravi introduced Prakash as his cousin'?",
+        "optionA": "To invite someone to a match",
+        "optionB": "To tell about someone meeting for the first time",
+        "optionC": "To wave hand from a distance",
+        "optionD": "To teach the rules of a game",
+        "correctAnswer": "B",
+        "explanation": "'Introduce' ର ଅର୍ଥ ହେଉଛି ପ୍ରଥମ ଥର ପାଇଁ ଭେଟୁଥିବା ଜଣେ ବ୍ୟକ୍ତିଙ୍କର ପରିଚୟ କରାଇଦେବା (to tell about someone meeting for the first time)।"
+      },
+      {
+        "questionNumber": 3,
+        "question": "What are the two main playthings required to play Lagori?",
+        "optionA": "A bat and a ball",
+        "optionB": "Seven flat stones and a ball",
+        "optionC": "A net and a whistle",
+        "optionD": "Seven round marbles and a stick",
+        "correctAnswer": "B",
+        "explanation": "ଲଗୋରୀ (Lagori) ଖେଳିବା ପାଇଁ ସାତୋଟି ଚେପଟା ପଥର (seven flat stones) ଏବଂ ଗୋଟିଏ ବଲ୍ ଆବଶ୍ୟକ ହୁଏ।"
+      },
+      {
+        "questionNumber": 4,
+        "question": "What is the meaning of the word 'stack' as used in the passage?",
+        "optionA": "To throw a ball quickly",
+        "optionB": "A neat pile of something placed one on the other",
+        "optionC": "To drop in different directions",
+        "optionD": "A boundary line on the field",
+        "correctAnswer": "B",
+        "explanation": "'Stack' ର ଅର୍ଥ ହେଉଛି କୌଣସି ଜିନିଷକୁ ଗୋଟିଏ ଉପରେ ଗୋଟିଏ ସଜାଡ଼ି ରଖିବା ବା ଥାକ କରିବା (a neat pile of something)।"
+      },
+      {
+        "questionNumber": 5,
+        "question": "Who is called an 'opponent' in a game?",
+        "optionA": "The captain of your own team",
+        "optionB": "The person who blows the whistle",
+        "optionC": "One who plays against somebody",
+        "optionD": "A villager watching the match",
+        "correctAnswer": "C",
+        "explanation": "'Opponent' (ପ୍ରତିପକ୍ଷ) ହେଉଛି ସେହି ବ୍ୟକ୍ତି ବା ଦଳ ଯିଏ ତୁମ ବିରୁଦ୍ଧରେ ଖେଳେ (one who plays against somebody)।"
+      }
+    ]
+  },
+  {
+    "passage": "Guneet told Prakash, 'Our Lagori team is called Sundarpur Tigers and our friend Deepa is our captain.' Ravi added that Deepa runs fast and informed Prakash that their opponent team was the 'Green Warriors' from the nearby village. Deepa wanted to make sure Prakash knew the rules. Imran explained, 'The field is marked with a boundary. The players should not go beyond the boundary. Seven flat stones are stacked one on the other, in the centre of the field.'",
+    "questions": [
+      {
+        "questionNumber": 6,
+        "question": "Who was the captain of the 'Sundarpur Tigers' team?",
+        "optionA": "Guneet",
+        "optionB": "Imran",
+        "optionC": "Deepa",
+        "optionD": "Ravi",
+        "correctAnswer": "C",
+        "explanation": "ଗୁନୀତ୍ ପ୍ରକାଶକୁ କହିଥିଲା ଯେ ସେମାନଙ୍କ ଦଳର ନାମ 'Sundarpur Tigers' ଏବଂ ଦୀପା ହେଉଛି ସେମାନଙ୍କ ଅଧିନାୟିକା (captain)।"
+      },
+      {
+        "questionNumber": 7,
+        "question": "Where did the opponent team 'Green Warriors' come from?",
+        "optionA": "From Sundarpur",
+        "optionB": "From the nearby village",
+        "optionC": "From a big city",
+        "optionD": "From Prakash's school",
+        "correctAnswer": "B",
+        "explanation": "ପ୍ରତିପକ୍ଷ ଦଳ 'Green Warriors' ପାଖ ଗାଁ (nearby village) ରୁ ଆସିଥିଲେ।"
+      },
+      {
+        "questionNumber": 8,
+        "question": "According to Imran's rules, where are the seven flat stones stacked?",
+        "optionA": "Outside the boundary",
+        "optionB": "In the centre of the field",
+        "optionC": "In one corner of the park",
+        "optionD": "Near the referee",
+        "correctAnswer": "B",
+        "explanation": "ଇମ୍ରାନ୍ ବୁଝାଇଥିବା ନିୟମ ଅନୁସାରେ ସାତୋଟି ଚେପଟା ପଥର ପଡ଼ିଆର ଠିକ୍ ମଝିରେ (in the centre of the field) ଥାକ କରି ରଖାଯାଏ।"
+      },
+      {
+        "questionNumber": 9,
+        "question": "What important boundary rule must all players follow during the match?",
+        "optionA": "Players must run outside the boundary to avoid the ball",
+        "optionB": "Players should not go beyond the marked boundary",
+        "optionC": "Only the captain can cross the boundary",
+        "optionD": "Players must stand on the boundary line",
+        "correctAnswer": "B",
+        "explanation": "ନିୟମ ଅନୁସାରେ କୌଣସି ଖେଳାଳି ଚିହ୍ନିତ ସୀମାରେଖା (boundary) ବାହାରକୁ ଯିବା ଉଚିତ ନୁହେଁ।"
+      },
+      {
+        "questionNumber": 10,
+        "question": "What does the word 'warrior' mean?",
+        "optionA": "A lazy player",
+        "optionB": "A fighter or competitor",
+        "optionC": "A referee",
+        "optionD": "A spectator",
+        "correctAnswer": "B",
+        "explanation": "ପାଠ୍ୟପୁସ୍ତକ ଅନୁସାରେ 'warrior' ର ଅର୍ଥ ହେଉଛି ଯୋଦ୍ଧା ବା ପ୍ରତିଯୋଗୀ (fighter, competitor)।"
+      }
+    ]
+  },
+  {
+    "passage": "The next day, all children gathered for the match. The referee blew the whistle and Deepa took the first shot. She threw the ball straight at the stack, and the stones scattered. Everyone cheered. The Sundarpur Tigers began to rebuild the stack of stones. The Green Warriors took the ball and aimed to hit the Sundarpur Tigers. Ravi stacked two stones and ducked when the ball was about to hit him. Deepa added a stone to the pile while a Green Warrior threw the ball at Guneet and Deepa. Imran shouted, 'Deepa, watch out! Here comes the ball.' Deepa replied, 'Thanks Imran! I dodged the ball just in time.'",
+    "questions": [
+      {
+        "questionNumber": 11,
+        "question": "How did the Lagori match officially begin?",
+        "optionA": "Imran stacked the stones",
+        "optionB": "The referee blew the whistle and Deepa took the first shot",
+        "optionC": "The Green Warriors threw the ball at Ravi",
+        "optionD": "The villagers clapped",
+        "correctAnswer": "B",
+        "explanation": "ରେଫେରୀ ସିଟି (whistle) ବଜାଇବା ପରେ ଦୀପା ପ୍ରଥମ ସଟ୍ ମାରି ଖେଳ ଆରମ୍ଭ କରିଥିଲା।"
+      },
+      {
+        "questionNumber": 12,
+        "question": "What does the word 'scattered' mean in 'the stones scattered'?",
+        "optionA": "Stayed neatly in a pile",
+        "optionB": "Dropped and spread in different directions",
+        "optionC": "Broke into powder",
+        "optionD": "Disappeared from the field",
+        "correctAnswer": "B",
+        "explanation": "'Scatter' ର ଅର୍ଥ ହେଉଛି ବିଭିନ୍ନ ଦିଗରେ ଛିଟିକି ପଡ଼ିବା (drop in different directions)।"
+      },
+      {
+        "questionNumber": 13,
+        "question": "How did Ravi save himself when the ball was about to hit him?",
+        "optionA": "He caught the ball",
+        "optionB": "He ran beyond the boundary",
+        "optionC": "He ducked (moved his head down quickly)",
+        "optionD": "He hid behind Imran",
+        "correctAnswer": "C",
+        "explanation": "ବଲ୍ ତା' ଦେହରେ ବାଜିବାକୁ ଯାଉଥିବା ବେଳେ ରବି ତୁରନ୍ତ ମୁଣ୍ଡ ନୁଆଁଇ (ducked) ନିଜକୁ ବଞ୍ଚାଇ ଦେଲା।"
+      },
+      {
+        "questionNumber": 14,
+        "question": "What is the meaning of 'dodge' in 'I dodged the ball just in time'?",
+        "optionA": "To hit the ball back",
+        "optionB": "A quick movement to avoid something",
+        "optionC": "To pick up a stone",
+        "optionD": "To shout loudly",
+        "correctAnswer": "B",
+        "explanation": "'Dodge' ର ଅର୍ଥ ହେଉଛି କୌଣସି ଜିନିଷରୁ ବର୍ତ୍ତିବା ପାଇଁ ଚଞ୍ଚଳ ଘୁଞ୍ଚିଯିବା (quick movement to avoid something)।"
+      },
+      {
+        "questionNumber": 15,
+        "question": "How many stones had been rebuilt by the Sundarpur Tigers by the end of this passage?",
+        "optionA": "Two stones",
+        "optionB": "Three stones",
+        "optionC": "Five stones",
+        "optionD": "Seven stones",
+        "correctAnswer": "B",
+        "explanation": "ରବି ୨ଟି ପଥର ଥାକ କଲା ଏବଂ ଦୀପା ଆଉ ୧ଟି ପଥର ଯୋଡ଼ିଲା—ଅର୍ଥାତ୍ ମୋଟ ୩ଟି ପଥର ଥାକ ହୋଇଥିଲା।"
+      }
+    ]
+  },
+  {
+    "passage": "Nidhi came running, placed the fourth and fifth stones, and ran away from the ball. Ravi came running with sweat all over his face and put the sixth stone in place. Only one stone was left. The Green Warriors tried one last time to hit Ravi with the ball. Before that, Prakash came and set the seventh stone on top. The final whistle blew and the referee announced that the Sundarpur Tigers had won. The players from both teams shook hands and thanked each other. The villagers clapped and cheered for both teams. Deepa said, 'That was so much fun! Even better than our video games!' Ravi agreed that they should play traditional games more.",
+    "questions": [
+      {
+        "questionNumber": 16,
+        "question": "Who placed the fourth, fifth, sixth, and seventh stones respectively?",
+        "optionA": "Ravi (4th & 5th), Nidhi (6th), Prakash (7th)",
+        "optionB": "Nidhi (4th & 5th), Ravi (6th), Prakash (7th)",
+        "optionC": "Deepa (4th & 5th), Prakash (6th), Ravi (7th)",
+        "optionD": "Nidhi (4th), Ravi (5th & 6th), Guneet (7th)",
+        "correctAnswer": "B",
+        "explanation": "ନିଧି ୪ର୍ଥ ଓ ୫ମ ପଥର, ରବି ୬ଷ୍ଠ ପଥର ଏବଂ ପ୍ରକାଶ ୭ମ (ଶେଷ) ପଥରଟିକୁ ଉପରେ ରଖିଥିଲା।"
+      },
+      {
+        "questionNumber": 17,
+        "question": "What good sportsmanship did the players of both teams show after the match?",
+        "optionA": "The losing team argued with the referee",
+        "optionB": "Both teams shook hands and thanked each other for a good game",
+        "optionC": "The winning team teased the Green Warriors",
+        "optionD": "They went home without talking to each other",
+        "correctAnswer": "B",
+        "explanation": "ଖେଳ ଶେଷରେ ଉଭୟ ଦଳର ଖେଳାଳି ପରସ୍ପର ସହ ହାତ ମିଳାଇଲେ (shook hands) ଏବଂ ଏକ ଭଲ ଖେଳ ପାଇଁ ଧନ୍ୟବାଦ ଜଣାଇଲେ।"
+      },
+      {
+        "questionNumber": 18,
+        "question": "How did the villagers react after the Sundarpur Tigers won?",
+        "optionA": "They cheered only for the Sundarpur Tigers",
+        "optionB": "They clapped and cheered for both teams",
+        "optionC": "They asked the children to play video games",
+        "optionD": "They left the field quietly",
+        "correctAnswer": "B",
+        "explanation": "ଗ୍ରାମବାସୀମାନେ କରତାଳି ମାରି ଉଭୟ ଦଳକୁ (both teams) ଉତ୍ସାହିତ କରିଥିଲେ।"
+      },
+      {
+        "questionNumber": 19,
+        "question": "What does the word 'traditional' mean in 'We should play our traditional games more'?",
+        "optionA": "Played on a computer screen",
+        "optionB": "Old and common, passed down over generations",
+        "optionC": "Very expensive to play",
+        "optionD": "Played only by adults",
+        "correctAnswer": "B",
+        "explanation": "'Traditional' (ପାରମ୍ପରିକ) ର ଅର୍ଥ ହେଉଛି ପୁରାତନ ଓ ବହୁଳ ପ୍ରଚଳିତ (old and common)।"
+      },
+      {
+        "questionNumber": 20,
+        "question": "Why did Deepa say that playing Lagori was 'even better than our video games'?",
+        "optionA": "Because video games have no rules",
+        "optionB": "Because traditional outdoor games bring real teamwork, physical activity, fun, and joy",
+        "optionC": "Because Lagori is played alone indoors",
+        "optionD": "Because video games cannot be played on sunny days",
+        "correctAnswer": "B",
+        "explanation": "ପାରମ୍ପରିକ ଖେଳରେ ଦଳଗତ କାର୍ଯ୍ୟ, ଦୌଡ଼ାଦୌଡ଼ି ଏବଂ ପ୍ରକୃତ ଆନନ୍ଦ ମିଳୁଥିବାରୁ ଏହା ଭିଡିଓ ଗେମ୍ ଅପେକ୍ଷା ବହୁତ ଭଲ।"
+      }
+    ]
+  },
+  {
+    "passage": "Two teams are necessary for any team game, and the number of players in each team varies from game to game. In football, cricket, and hockey, each team has 11 players. A volleyball team has 6 players, while a basketball team has 5 players. In badminton, singles is played with 1 player on each side and doubles has 2 players in each team. Playing outdoor and traditional games like Lagori, Kabaddi, and Kho-Kho keeps us active, healthy, and builds strong friendships.",
+    "questions": [
+      {
+        "questionNumber": 21,
+        "question": "Which group of games has exactly 11 players in each team?",
+        "optionA": "Football, volleyball, and basketball",
+        "optionB": "Football, cricket, and hockey",
+        "optionC": "Cricket, badminton, and hockey",
+        "optionD": "Volleyball, cricket, and kabaddi",
+        "correctAnswer": "B",
+        "explanation": "ଫୁଟ୍‌ବଲ୍, କ୍ରିକେଟ୍ ଏବଂ ହକି—ଏହି ତିନୋଟି ଯାକ ଖେଳରେ ପ୍ରତି ଦଳରେ ୧୧ ଜଣ ଲେଖାଏଁ ଖେଳାଳି ଥାଆନ୍ତି।"
+      },
+      {
+        "questionNumber": 22,
+        "question": "How many players are there in a volleyball team and a basketball team respectively?",
+        "optionA": "5 and 6",
+        "optionB": "6 and 5",
+        "optionC": "11 and 6",
+        "optionD": "6 and 2",
+        "correctAnswer": "B",
+        "explanation": "ଭଲିବଲ୍ ଦଳରେ ୬ ଜଣ ଏବଂ ବାସ୍କେଟବଲ୍ ଦଳରେ ୫ ଜଣ ଖେଳାଳି ଥାଆନ୍ତି।"
+      },
+      {
+        "questionNumber": 23,
+        "question": "In badminton 'doubles', how many total players are on the court (both teams combined)?",
+        "optionA": "2 players",
+        "optionB": "4 players",
+        "optionC": "6 players",
+        "optionD": "1 player",
+        "correctAnswer": "B",
+        "explanation": "ବ୍ୟାଡମିଣ୍ଟନ doubles ରେ ପ୍ରତି ଦଳରେ ୨ ଜଣ ଲେଖାଏଁ ଥାଆନ୍ତି, ତେଣୁ ଉଭୟ ଦଳ ମିଶି ମୋଟ ୪ ଜଣ ଖେଳାଳି କୋର୍ଟରେ ଥାଆନ୍ତି।"
+      },
+      {
+        "questionNumber": 24,
+        "question": "Identify the ODD ONE OUT that does NOT use a ball while playing:",
+        "optionA": "Cricket",
+        "optionB": "Hockey",
+        "optionC": "Skipping",
+        "optionD": "Volleyball",
+        "correctAnswer": "C",
+        "explanation": "କ୍ରିକେଟ୍, ହକି ଓ ଭଲିବଲ୍ ଖେଳିବାରେ ବଲ୍ ବ୍ୟବହାର ହୁଏ, କିନ୍ତୁ ସ୍କିପିଂ (Skipping) ରେ ଦଉଡ଼ି ବ୍ୟବହାର ହୁଏ।"
+      },
+      {
+        "questionNumber": 25,
+        "question": "Identify the ODD ONE OUT from this list of sports activities: 'climbing, sprinting, jumping, stretching, writing'.",
+        "optionA": "Sprinting",
+        "optionB": "Stretching",
+        "optionC": "Writing",
+        "optionD": "Climbing",
+        "correctAnswer": "C",
+        "explanation": "Climbing, sprinting, jumping ଓ stretching ହେଉଛି ଶାରୀରିକ କ୍ରୀଡ଼ା ଅଭ୍ୟାସ, କିନ୍ତୁ 'writing' (ଲେଖିବା) କ୍ରୀଡ଼ା ନୁହେଁ।"
+      }
+    ]
+  },
+  {
+    "section": "Grammar",
+    "questions": [
+      {
+        "questionNumber": 26,
+        "question": "Choose the correct pair of Cardinal and Ordinal numbers to complete the sentences: (1) A week has ______ days. (2) Lal Bahadur Shastri was the ______ Prime Minister of India.",
+        "optionA": "seventh / two",
+        "optionB": "seven / second",
+        "optionC": "seven / two",
+        "optionD": "seventh / second",
+        "correctAnswer": "B",
+        "explanation": "'How many?' (କେତୋଟି) ପାଇଁ Cardinal number ('seven') ଏବଂ 'Which one?' (କେଉଁ ସ୍ଥାନ) ପାଇଁ Ordinal number ('second') ବସେ।"
+      },
+      {
+        "questionNumber": 27,
+        "question": "Which of the following sentences is grammatically CORRECT regarding the word 'cousin'?",
+        "optionA": "Prakash is my cousin brother.",
+        "optionB": "Nidhi is my cousin sister.",
+        "optionC": "Prakash is my cousin.",
+        "optionD": "He is my brother cousin.",
+        "correctAnswer": "C",
+        "explanation": "'Cousin' ଏକ common gender ଶବ୍ଦ, ତେଣୁ ଏହା ସହ 'brother' ବା 'sister' ଲଗାଇବା ବ୍ୟାକରଣଗତ ଭାବରେ ଭୁଲ୍। 'Prakash is my cousin.' ସଠିକ୍।"
+      },
+      {
+        "questionNumber": 28,
+        "question": "Choose the correct opposite of the word 'margin' in: 'Manisha coloured the margin of the page.'",
+        "optionA": "boundary",
+        "optionB": "border",
+        "optionC": "centre",
+        "optionD": "edge",
+        "correctAnswer": "C",
+        "explanation": "'Margin' (ଧାର/ସୀମା) ର ବିପରୀତ ଶବ୍ଦ ହେଉଛି 'centre' (କେନ୍ଦ୍ର ବା ମଝି)।"
+      },
+      {
+        "questionNumber": 29,
+        "question": "Choose the correctly rearranged sentence for: boundary / field / is / the / marked / a / with",
+        "optionA": "A boundary is marked with the field.",
+        "optionB": "The field is marked with a boundary.",
+        "optionC": "Field is the marked with a boundary.",
+        "optionD": "With a boundary the field marked is.",
+        "correctAnswer": "B",
+        "explanation": "ସଠିକ୍ ଅର୍ଥପୂର୍ଣ୍ଣ ବାକ୍ୟଟି ହେଉଛି: 'The field is marked with a boundary.'।"
+      },
+      {
+        "questionNumber": 30,
+        "question": "Unscramble the letters 'DEOTIUS' using the hint 'a place or region beyond a boundary':",
+        "optionA": "STUDIES",
+        "optionB": "OUTSIDE",
+        "optionC": "TEDIOUS",
+        "optionD": "OUTSIDEA",
+        "correctAnswer": "B",
+        "explanation": "'DEOTIUS' ଅକ୍ଷରଗୁଡ଼ିକୁ ସଜାଡ଼ିଲେ 'OUTSIDE' (ବାହାର) ଶବ୍ଦଟି ମିଳେ, ଯାହାର ଅର୍ଥ ସୀମାରେଖା ବାହାରେ ଥିବା ସ୍ଥାନ।"
+      }
+    ]
+  }
+]
