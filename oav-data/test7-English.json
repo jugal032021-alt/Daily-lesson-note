@@ -1,0 +1,332 @@
+[
+  {
+    "passage": "Hop a little, Jump a little, One, two, three. Skip a little, Run a little, Tap one knee. Bend a little, Stretch a little, Nod your head. Yawn a little, Sleep a little, in your bed.",
+    "questions": [
+      {
+        "questionNumber": 1,
+        "question": "Which body parts are mentioned in the rhyme?",
+        "optionA": "Hands and feet",
+        "optionB": "Knee and head",
+        "optionC": "Eyes and ears",
+        "optionD": "Arms and legs",
+        "correctAnswer": "B",
+        "explanation": "କବିତାରେ 'Tap one knee' (ଆଣ୍ଠୁ) ଏବଂ 'Nod your head' (ମୁଣ୍ଡ) — ଏହି ଦୁଇଟି ଅଙ୍ଗର ନାମ ଉଲ୍ଲେଖ ଅଛି।"
+      },
+      {
+        "questionNumber": 2,
+        "question": "What does the sequence of actions in the rhyme move from and end with?",
+        "optionA": "From sleeping to running",
+        "optionB": "From active physical movements to resting and sleeping",
+        "optionC": "From singing to playing hockey",
+        "optionD": "From studying to eating",
+        "correctAnswer": "B",
+        "explanation": "କବିତାଟି ଡେଇଁବା, ଦୌଡ଼ିବା ଭଳି ସକ୍ରିୟ ବ୍ୟାୟାମରୁ ଆରମ୍ଭ ହୋଇ ଶେଷରେ ହାଇ ମାରିବା (yawn) ଓ ଶୋଇବା (sleep) ରେ ଶେଷ ହୋଇଛି।"
+      },
+      {
+        "questionNumber": 3,
+        "question": "Which action in the rhyme shows that a person is feeling sleepy or tired?",
+        "optionA": "Hop",
+        "optionB": "Stretch",
+        "optionC": "Yawn",
+        "optionD": "Skip",
+        "correctAnswer": "C",
+        "explanation": "'Yawn' (ହାଇ ମାରିବା) ଦର୍ଶାଏ ଯେ ଜଣେ ବ୍ୟକ୍ତି କ୍ଳାନ୍ତ ହୋଇଛି ବା ତାକୁ ନିଦ ଲାଗୁଛି।"
+      },
+      {
+        "questionNumber": 4,
+        "question": "Which pair of words in the rhyme are rhyming words?",
+        "optionA": "hop - jump",
+        "optionB": "three - knee",
+        "optionC": "bend - stretch",
+        "optionD": "yawn - sleep",
+        "correctAnswer": "B",
+        "explanation": "'three' ଏବଂ 'knee' ର ଶେଷ ଉଚ୍ଚାରଣ ସମାନ, ତେଣୁ ଏଗୁଡ଼ିକ rhyming words ଅଟନ୍ତି (ସେହିପରି 'head' ଓ 'bed')।"
+      },
+      {
+        "questionNumber": 5,
+        "question": "How many action words (verbs) are used in the first two stanzas (up to 'Tap one knee')?",
+        "optionA": "Three",
+        "optionB": "Four",
+        "optionC": "Five",
+        "optionD": "Six",
+        "correctAnswer": "C",
+        "explanation": "ପ୍ରଥମ ଦୁଇଟି ପଦରେ ୫ଟି କ୍ରିୟାପଦ (action words) ଅଛି: Hop, Jump, Skip, Run ଏବଂ Tap।"
+      }
+    ]
+  },
+  {
+    "passage": "Active boy Anant, plays the game of hockey, even when the ground is rocky. Graceful girl Geeta, practises on her skates, and learns daily from her mistakes. Little boy Lalit, proudly plays a guitar, while his friend joins him with a sitar.",
+    "questions": [
+      {
+        "questionNumber": 6,
+        "question": "What quality of Anant is shown by his playing hockey 'even when the ground is rocky'?",
+        "optionA": "He is careless about getting hurt",
+        "optionB": "He is determined, active, and dedicated to the game despite difficulties",
+        "optionC": "He does not like smooth playgrounds",
+        "optionD": "He only plays indoor games",
+        "correctAnswer": "B",
+        "explanation": "ପଥୁରିଆ ପଡ଼ିଆ (rocky ground) ଥିଲେ ମଧ୍ୟ ଅନନ୍ତ ହକି ଖେଳିବା ଦର୍ଶାଏ ଯେ ସେ ଅତ୍ୟନ୍ତ ସକ୍ରିୟ ଓ ଖେଳ ପ୍ରତି ସମର୍ପିତ।"
+      },
+      {
+        "questionNumber": 7,
+        "question": "How does Geeta improve her skating skills every day?",
+        "optionA": "By watching others skate",
+        "optionB": "By practising regularly and learning from her mistakes",
+        "optionC": "By buying new skates daily",
+        "optionD": "By avoiding difficult tricks",
+        "correctAnswer": "B",
+        "explanation": "ଗୀତା ପ୍ରତିଦିନ ସ୍କେଟିଂ ଅଭ୍ୟାସ କରେ ଏବଂ ନିଜର ଭୁଲ୍‌ରୁ ଶିଖି (learns daily from her mistakes) ଉନ୍ନତି କରେ।"
+      },
+      {
+        "questionNumber": 8,
+        "question": "Which two musical instruments are played together in the third stanza?",
+        "optionA": "Flute and tabla",
+        "optionB": "Guitar and sitar",
+        "optionC": "Violin and harmonium",
+        "optionD": "Guitar and flute",
+        "correctAnswer": "B",
+        "explanation": "ଲଳିତ ଗିଟାର୍ (guitar) ବଜାଉଥିବା ବେଳେ ତା'ର ବନ୍ଧୁ ସୀତାର୍ (sitar) ବଜାଇ ତା' ସହ ଯୋଗ ଦିଏ।"
+      },
+      {
+        "questionNumber": 9,
+        "question": "What does the word 'graceful' mean in the poem?",
+        "optionA": "Fast and loud",
+        "optionB": "Beautiful and smooth in movement",
+        "optionC": "Very small",
+        "optionD": "Angry and rough",
+        "correctAnswer": "B",
+        "explanation": "ପାଠ୍ୟପୁସ୍ତକ ଅନୁସାରେ 'graceful' ର ଅର୍ଥ ହେଉଛି ସୁନ୍ଦର ଓ ମନୋରମ (beautiful)।"
+      },
+      {
+        "questionNumber": 10,
+        "question": "In the sentence 'proudly plays a guitar', what does the word 'proudly' mean?",
+        "optionA": "With fear and shyness",
+        "optionB": "With pride and a feeling of deep pleasure",
+        "optionC": "With anger",
+        "optionD": "Without any interest",
+        "correctAnswer": "B",
+        "explanation": "'Proudly' ର ଅର୍ଥ ହେଉଛି ଗର୍ବ ଏବଂ ଗଭୀର ଆନନ୍ଦର ସହିତ (with pride, with a feeling of deep pleasure)।"
+      }
+    ]
+  },
+  {
+    "passage": "Swift girl Shabana, after winning a cycle race, happily celebrates her fastest pace. And then there is me, musical Meena, singing in rhythm. Cheerful children everywhere, playing is a joy! for every girl and boy.",
+    "questions": [
+      {
+        "questionNumber": 11,
+        "question": "Why is Shabana described as 'Swift girl Shabana'?",
+        "optionA": "Because she sings very softly",
+        "optionB": "Because she is very fast and prompt, winning a cycle race at her fastest pace",
+        "optionC": "Because she plays the sitar well",
+        "optionD": "Because she practises skating",
+        "correctAnswer": "B",
+        "explanation": "'Swift' ର ଅର୍ଥ ହେଉଛି ଦ୍ରୁତ ବା ଚଞ୍ଚଳ (prompt)। ସବାନା ସବୁଠାରୁ ଦ୍ରୁତ ଗତିରେ ସାଇକେଲ୍ ରେସ୍ ଜିତିଥିବାରୁ ତାକୁ 'Swift girl' କୁହାଯାଇଛି।"
+      },
+      {
+        "questionNumber": 12,
+        "question": "Who is the speaker ('me') in the poem?",
+        "optionA": "Geeta",
+        "optionB": "Shabana",
+        "optionC": "Meena",
+        "optionD": "Lalit",
+        "correctAnswer": "C",
+        "explanation": "'And then there is me, musical Meena' ଧାଡ଼ିରୁ ଜଣାପଡ଼େ ଯେ କବିତାର ବକ୍ତା ('me') ହେଉଛି ମୀନା।"
+      },
+      {
+        "questionNumber": 13,
+        "question": "What does the word 'rhythm' mean in the line 'singing in rhythm'?",
+        "optionA": "A very loud shout",
+        "optionB": "A regular repeated sound or beat",
+        "optionC": "A musical instrument",
+        "optionD": "A type of cycle race",
+        "correctAnswer": "B",
+        "explanation": "ପାଠ୍ୟପୁସ୍ତକ ଅନୁସାରେ 'rhythm' ର ଅର୍ଥ ହେଉଛି ତାଳ ବା ନିୟମିତ ପୁନରାବୃତ୍ତି ହେଉଥିବା ସ୍ୱର (a regular repeated sound)।"
+      },
+      {
+        "questionNumber": 14,
+        "question": "What does the word 'pace' refer to in 'happily celebrates her fastest pace'?",
+        "optionA": "A bicycle wheel",
+        "optionB": "A step taken or speed of movement",
+        "optionC": "A prize medal",
+        "optionD": "A rocky road",
+        "correctAnswer": "B",
+        "explanation": "'Pace' ର ଅର୍ଥ ହେଉଛି ଗତି ବା ପଦକ୍ଷେପ (a step taken / speed)।"
+      },
+      {
+        "questionNumber": 15,
+        "question": "According to the poem and the lesson's Mental Talk, what keeps our body and mind fit?",
+        "optionA": "Only sleeping all day",
+        "optionB": "Games, sports, and music",
+        "optionC": "Only watching television",
+        "optionD": "Avoiding all outdoor activities",
+        "correctAnswer": "B",
+        "explanation": "ପାଠ୍ୟପୁସ୍ତକର 'Mental Talk' ଅନୁସାରେ ଖେଳକୁଦ ଓ ସଙ୍ଗୀତ (Games, sports and music) ଆମ ଶରୀର ଓ ମନକୁ ସୁସ୍ଥ ରଖେ।"
+      }
+    ]
+  },
+  {
+    "passage": "This is a very good game for keeping our body and mind fit and fine. In this game, there are two teams. One player from the first team crosses into the second team's side while chanting the name of the game continuously without taking a breath! The goal is to touch as many players as possible and return to their side before being caught. If the player is caught, the other team scores.",
+    "questions": [
+      {
+        "questionNumber": 16,
+        "question": "Which traditional Indian game is described in this passage?",
+        "optionA": "Hockey",
+        "optionB": "Kho-Kho",
+        "optionC": "Kabaddi",
+        "optionD": "Cricket",
+        "correctAnswer": "C",
+        "explanation": "ନିଃଶ୍ୱାସ ନ ନେଇ ଖେଳର ନାମ ('କବାଡ଼ି-କବାଡ଼ି') ଲଗାତାର ଉଚ୍ଚାରଣ କରି ବିପକ୍ଷ ଦଳର ଖେଳାଳିଙ୍କୁ ଛୁଇଁ ଫେରିଆସିବା ହେଉଛି 'କବାଡ଼ି' (Kabaddi) ଖେଳ।"
+      },
+      {
+        "questionNumber": 17,
+        "question": "What must the player do continuously while crossing into the opponent's side?",
+        "optionA": "Hold a hockey stick",
+        "optionB": "Chant the name of the game without taking a breath",
+        "optionC": "Hop on one leg",
+        "optionD": "Throw a ball",
+        "correctAnswer": "B",
+        "explanation": "ଖେଳାଳି ଜଣକ ବିନା ନିଃଶ୍ୱାସ ନେଇ ଲଗାତାର ଖେଳର ନାମ ଉଚ୍ଚାରଣ (chanting) କରି ବିପକ୍ଷ ପଟକୁ ଯିବାକୁ ପଡ଼େ।"
+      },
+      {
+        "questionNumber": 18,
+        "question": "What is the main goal of the player entering the second team's side?",
+        "optionA": "To stay on the other side forever",
+        "optionB": "To touch as many players as possible and return safely before being caught",
+        "optionC": "To catch the ball from the other team",
+        "optionD": "To run around the playground",
+        "correctAnswer": "B",
+        "explanation": "ଯଥାସମ୍ଭବ ଅଧିକ ଖେଳାଳିଙ୍କୁ ଛୁଇଁ ଧରା ନ ପଡ଼ି ନିଜ ପଟକୁ ଫେରିଆସିବା ହେଉଛି ଖେଳାଳିର ମୁଖ୍ୟ ଲକ୍ଷ୍ୟ।"
+      },
+      {
+        "questionNumber": 19,
+        "question": "When does the defending (other) team score a point?",
+        "optionA": "When the player returns safely",
+        "optionB": "When the player is caught before returning to their side",
+        "optionC": "When the player starts chanting",
+        "optionD": "When the game begins",
+        "correctAnswer": "B",
+        "explanation": "ଯଦି ବିପକ୍ଷ ଦଳର ପଟକୁ ଯାଇଥିବା ଖେଳାଳି ଧରାପଡ଼ିଯାଏ (is caught), ତେବେ ବିପକ୍ଷ ଦଳ ପଏଣ୍ଟ (score) ପାଏ।"
+      },
+      {
+        "questionNumber": 20,
+        "question": "Why is this game considered very good for players?",
+        "optionA": "It requires expensive equipment",
+        "optionB": "It keeps both the body and mind fit and fine",
+        "optionC": "It is played while sitting in a room",
+        "optionD": "Only one player can play it",
+        "correctAnswer": "B",
+        "explanation": "ଏହି ଖେଳ ଶରୀର ଏବଂ ମନ ଉଭୟକୁ ସୁସ୍ଥ ଓ ସବଳ (fit and fine) ରଖିବାରେ ସାହାଯ୍ୟ କରେ।"
+      }
+    ]
+  },
+  {
+    "passage": "India is proud of many famous personalities who have excelled in sports, music, dance, and the freedom struggle. Lata Mangeshkar is remembered as a legendary playback singer. Padmini Rout from Odisha is a renowned chess champion. Guru Kelucharan Mohapatra is honoured as the father of Odissi Dance. Veer Surendra Sai was a great freedom fighter from Odisha. Along with them, India also celebrates its hockey champions, international cricketers, and Olympic sprinters who inspire young children.",
+    "questions": [
+      {
+        "questionNumber": 21,
+        "question": "Who is honoured as the 'father of Odissi Dance'?",
+        "optionA": "Veer Surendra Sai",
+        "optionB": "Kelucharan Mohapatra",
+        "optionC": "Padmini Rout",
+        "optionD": "Lata Mangeshkar",
+        "correctAnswer": "B",
+        "explanation": "ଗୁରୁ କେଳୁଚରଣ ମହାପାତ୍ରଙ୍କୁ ଓଡ଼ିଶୀ ନୃତ୍ୟର ଜନକ (father of Odissi Dance) ଭାବରେ ସମ୍ମାନିତ କରାଯାଏ।"
+      },
+      {
+        "questionNumber": 22,
+        "question": "In which field has Padmini Rout earned fame?",
+        "optionA": "Playback singing",
+        "optionB": "Hockey",
+        "optionC": "Chess",
+        "optionD": "Olympic sprinting",
+        "correctAnswer": "C",
+        "explanation": "ଓଡ଼ିଶାର ପଦ୍ମିନୀ ରାଉତ ଜଣେ ପ୍ରସିଦ୍ଧ ଚେସ୍ ଚାମ୍ପିଅନ୍ (chess champion) ଅଟନ୍ତି।"
+      },
+      {
+        "questionNumber": 23,
+        "question": "Which famous personality in the passage was a great freedom fighter?",
+        "optionA": "Lata Mangeshkar",
+        "optionB": "Veer Surendra Sai",
+        "optionC": "Kelucharan Mohapatra",
+        "optionD": "Padmini Rout",
+        "correctAnswer": "B",
+        "explanation": "ବୀର ସୁରେନ୍ଦ୍ର ସାଏ ଓଡ଼ିଶାର ଜଣେ ମହାନ୍ ସ୍ୱାଧୀନତା ସଂଗ୍ରାମୀ (freedom fighter) ଥିଲେ।"
+      },
+      {
+        "questionNumber": 24,
+        "question": "What was Lata Mangeshkar famous as?",
+        "optionA": "A classical dancer",
+        "optionB": "A playback singer",
+        "optionC": "A chess player",
+        "optionD": "A sprinter",
+        "correctAnswer": "B",
+        "explanation": "ଲତା ମଙ୍ଗେସକର ଜଣେ କିମ୍ବଦନ୍ତୀ ପ୍ରଚ୍ଛଦପଟ ଗାୟିକା (playback singer) ଭାବରେ ପରିଚିତ।"
+      },
+      {
+        "questionNumber": 25,
+        "question": "What does the word 'inspire' mean in the last sentence?",
+        "optionA": "To discourage someone",
+        "optionB": "To encourage and fill someone with the desire to do something great",
+        "optionC": "To stop someone from playing",
+        "optionD": "To forget someone's work",
+        "correctAnswer": "B",
+        "explanation": "'Inspire' ର ଅର୍ଥ ହେଉଛି ପ୍ରେରଣା ଦେବା ବା ଉତ୍ସାହିତ କରିବା।"
+      }
+    ]
+  },
+  {
+    "section": "Grammar",
+    "questions": [
+      {
+        "questionNumber": 26,
+        "question": "Identify the INCORRECT pair of Describing Word (Adjective) + Naming Word (Noun):",
+        "optionA": "hardworking children",
+        "optionB": "rocky road",
+        "optionC": "healthy vegetables",
+        "optionD": "blue leaves",
+        "correctAnswer": "D",
+        "explanation": "ପାଠ୍ୟପୁସ୍ତକ ଅନୁସାରେ 'blue sky' ଓ 'green leaves' ସଠିକ୍ ଯୋଡ଼ି; 'blue leaves' ଉପଯୁକ୍ତ ନୁହେଁ।"
+      },
+      {
+        "questionNumber": 27,
+        "question": "In the sentence 'Graceful Geeta practises on her skates', which word is an Adjective (describing word)?",
+        "optionA": "Geeta",
+        "optionB": "Graceful",
+        "optionC": "practises",
+        "optionD": "skates",
+        "correctAnswer": "B",
+        "explanation": "'Graceful' ଶବ୍ଦଟି 'Geeta' (Noun) ର ଗୁଣ ବର୍ଣ୍ଣନା କରୁଥିବାରୁ ଏହା ଏକ Adjective (describing word)।"
+      },
+      {
+        "questionNumber": 28,
+        "question": "Choose the option where ALL three words contain double letters to fill the blanks: 'This is my pet ______. It loves to eat ______. It is ______ in colour.'",
+        "optionA": "parrot / chillies / green",
+        "optionB": "bird / mango / green",
+        "optionC": "parrot / fruits / red",
+        "optionD": "cat / milk / white",
+        "correctAnswer": "A",
+        "explanation": "'parrot' (rr), 'chillies' (ll) ଏବଂ 'green' (ee) — ଏହି ତିନୋଟି ଯାକ ଶବ୍ଦରେ double letters ଅଛି।"
+      },
+      {
+        "questionNumber": 29,
+        "question": "Which of the following is NOT a correct rhyming pair from the poem?",
+        "optionA": "hockey - rocky",
+        "optionB": "guitar - sitar",
+        "optionC": "skates - mistakes",
+        "optionD": "race - rhythm",
+        "correctAnswer": "D",
+        "explanation": "'race' ର rhyming word ହେଉଛି 'pace', କିନ୍ତୁ 'rhythm' ସହ ଏହାର ଉଚ୍ଚାରଣ ମିଳୁନାହିଁ।"
+      },
+      {
+        "questionNumber": 30,
+        "question": "Arrange the jumbled lines of the last stanza in the correct order: (1) for every girl and boy. (2) Cheerful children everywhere, (3) playing is a joy!",
+        "optionA": "1 - 2 - 3",
+        "optionB": "2 - 3 - 1",
+        "optionC": "3 - 2 - 1",
+        "optionD": "2 - 1 - 3",
+        "correctAnswer": "B",
+        "explanation": "କବିତାର ଶେଷ ପଦର ସଠିକ୍ କ୍ରମ ହେଉଛି: (2) Cheerful children everywhere, (3) playing is a joy! (1) for every girl and boy."
+      }
+    ]
+  }
+]
