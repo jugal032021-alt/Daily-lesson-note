@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monthly Day-Wise Lesson Plan - Odishapathasala.in</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        window.MathJax = {
+            tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['\\[', '\\]'], ['$$', '$$']] },
+            startup: { typeset: false }
+        };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: #f4f8fc; margin: 0; padding: 15px; }
+        .container { max-width: 950px; margin: 0 auto; background: #fff; padding: 22px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+        .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; flex-wrap: wrap; gap: 10px; }
+        .btn { padding: 9px 16px; border-radius: 8px; border: none; font-weight: bold; cursor: pointer; text-decoration: none; font-size: 14px; display: inline-flex; align-items: center; gap: 6px; }
+        .btn-back { background: #002b80; color: #fff; }
+        .btn-print { background: #10b981; color: #fff; }
+        .plan-header { text-align: center; border-bottom: 2px solid #002b80; padding-bottom: 14px; margin-bottom: 20px; }
+        .plan-header h1 { color: #002b80; font-size: 22px; margin: 0 0 10px; }
+        .badge { display: inline-block; background: #e0edff; color: #003399; padding: 6px 14px; border-radius: 20px; font-weight: 700; font-size: 14px; margin: 3px; }
+        .plan-content { white-space: pre-wrap; line-height: 1.8; color: #1e293b; font-size: 15.5px; background: #fafcff; padding: 20px; border-radius: 10px; border: 1px solid #bfdbfe; }
+        .empty-msg { text-align: center; color: #dc2626; font-weight: bold; padding: 30px; font-size: 16px; }
+        @media print { .top-bar { display: none; } body { background: #fff; padding: 0; } .container { box-shadow: none; } .plan-content { border: none; padding: 0; } }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="top-bar">
+        <a href="index.html" class="btn btn-back"><i class="fa-solid fa-arrow-left"></i> Home କୁ ଫେରନ୍ତୁ</a>
+        <button onclick="window.print()" class="btn btn-print"><i class="fa-solid fa-print"></i> Print / Save PDF</button>
+    </div>
+
+    <div class="plan-header">
+        <h1>📅 ମାସିକ ଶିକ୍ଷଣ ଯୋଜନା (Monthly Day-Wise Lesson Plan)</h1>
+        <div id="metaBadges"></div>
+    </div>
+
+    <div id="planContainer" style="text-align:center; padding:20px;">ଲୋଡ୍ ହେଉଛି...</div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+<script>
+    const firebaseConfig = {
+        apiKey: "AIzaSyCq18Y1jPbJ8P3kTpiKlq050BILPVDQLYE",
+        authDomain: "daily-lesson-note.firebaseapp.com",
+        databaseURL: "https://daily-lesson-note-default-rtdb.asia-southeast1.firebasedatabase.app",
+        projectId: "daily-lesson-note"
+    };
+    if (!firebase.apps.length) { firebase.initializeApp(firebaseConfig); }
+    const db = firebase.firestore();
+
+    const params = new URLSearchParams(window.location.search);
+    const month = params.get("month");
+    const cls = params.get("class");
+    const book = params.get("book");
+
+    document.getElementById("metaBadges").innerHTML = `
+        <span class="badge">📅 ମାସ: ${month || "-"}</span>
+        <span class="badge">🎓 ଶ୍ରେଣୀ: ${cls || "-"}</span>
+        <span class="badge">📚 ବହି: ${book || "-"}</span>
+    `;
+
+    async function loadFullMonthlyPlan() {
+        const container = document.getElementById("planContainer");
+        if (!month || !cls || !book) {
+            container.innerHTML = `<div class="empty-msg">ସଠିକ୍ ମାସ, ଶ୍ରେଣୀ ଓ ବହି ବଛାଯାଇନାହିଁ।</div>`;
+            return;
+        }
+
+        const docId = `${month}_${cls}_${book}`.replace(/\s+/g, "_");
+        try {
+            const doc = await db.collection("monthly_lesson_plans").doc(docId).get();
+            if (!doc.exists) {
+                container.innerHTML = `<div class="empty-msg">ଏହି ମାସ ପାଇଁ କୌଣସି Lesson Plan ଅପଲୋଡ୍ ହୋଇନାହିଁ।</div>`;
+                return;
+            }
+
+            container.innerHTML = `<div class="plan-content">${doc.data().content}</div>`;
+            if (window.MathJax && MathJax.typesetPromise) {
+                MathJax.typesetPromise();
+            }
+        } catch (err) {
+            console.error(err);
+            container.innerHTML = `<div class="empty-msg">ଡାଟା ଲୋଡ୍ କରିବାରେ ତ୍ରୁଟି ହେଲା: ${err.message}</div>`;
+        }
+    }
+
+    loadFullMonthlyPlan();
+</script>
+</body>
+</html>
