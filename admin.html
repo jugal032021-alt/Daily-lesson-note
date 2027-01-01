@@ -85,6 +85,7 @@ if (sessionStorage.getItem("adminLoggedIn") !== "true" && localStorage.getItem("
 
 <!-- FIREBASE & APP SCRIPT -->
 <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
 <script>
 const firebaseConfig = {
 apiKey: "AIzaSyCq18Y1jPbJ8P3kTpiKlq050BILPVDQLYE",
@@ -95,7 +96,53 @@ projectId: "daily-lesson-note"
 if (!firebase.apps.length) { firebase.initializeApp(firebaseConfig); }
 </script>
 <script src="app.js"></script>
-    <!-- OAV-2026 Admin Management Section -->
+
+<!-- MONTHLY LESSON PLAN (FULL MONTH AT ONCE) -->
+<div id="monthlyPlanAdmin" style="background: white; padding: 20px; border-radius: 8px; margin-top: 20px; border-top: 4px solid #15803d; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+    <h3 style="color: #15803d; margin-top: 0;">📅 Monthly Lesson Plan Upload (ପୂରା ମାସ ଏକାସାଙ୍ଗରେ)</h3>
+    <p style="color: #666; font-size: 14px;">ମାସ, ଶ୍ରେଣୀ ଓ ବହି ବାଛନ୍ତୁ - ପୁରୁଣା ଥିଲେ ଅଟୋ-ଲୋଡ୍ ହେବ, ନଚେତ୍ ନୂଆ ସେଭ୍ ହେବ।</p>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; margin-bottom: 12px;">
+        <div>
+            <label style="font-weight: bold; font-size: 13px;">ମାସ (Month):</label>
+            <input type="month" id="mpMonth" onchange="checkFullMonthlyPlan()" style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;">
+        </div>
+        <div>
+            <label style="font-weight: bold; font-size: 13px;">ଶ୍ରେଣୀ (Class):</label>
+            <select id="mpClass" onchange="loadMpBooks(); checkFullMonthlyPlan();" style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;">
+                <option value="">ଶ୍ରେଣୀ ବାଛନ୍ତୁ</option>
+                <option value="Class 1">Class 1</option>
+                <option value="Class 2">Class 2</option>
+                <option value="Class 3">Class 3</option>
+                <option value="Class 4">Class 4</option>
+                <option value="Class 5">Class 5</option>
+                <option value="Class 6">Class 6</option>
+                <option value="Class 7">Class 7</option>
+                <option value="Class 8">Class 8</option>
+            </select>
+        </div>
+        <div>
+            <label style="font-weight: bold; font-size: 13px;">ବହି / ବିଷୟ (Book):</label>
+            <select id="mpBook" onchange="checkFullMonthlyPlan()" style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;">
+                <option value="">ପ୍ରଥମେ ଶ୍ରେଣୀ ବାଛନ୍ତୁ</option>
+            </select>
+        </div>
+    </div>
+
+    <div style="margin-bottom: 12px;">
+        <label style="font-weight: bold; font-size: 13px;">ପୂରା ମାସର Day-Wise ଲେସନ୍ ପ୍ଲାନ୍ (Full Month Content):</label>
+        <textarea id="mpContent" rows="16" placeholder="ଏଠାରେ Day 1 ରୁ Day 29/30 ଯାଏଁ ପୂରା ମାସର ଲେସନ୍ ପ୍ଲାନ୍ ଏକାସାଙ୍ଗରେ ପେଷ୍ଟ୍ କରନ୍ତୁ..." style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; line-height: 1.6;"></textarea>
+    </div>
+
+    <p id="mpStatus" style="font-size: 13px; font-weight: bold; color: #0056b3; margin-bottom: 10px;"></p>
+
+    <div style="display: flex; gap: 10px;">
+        <button type="button" onclick="saveFullMonthlyPlan()" style="background: #15803d; color: white; border: none; padding: 10px 22px; font-weight: bold; border-radius: 5px; cursor: pointer;">ସେଭ୍ / ଅପଡେଟ୍ କରନ୍ତୁ</button>
+        <button type="button" id="mpDeleteBtn" onclick="deleteFullMonthlyPlan()" style="background: #dc3545; color: white; border: none; padding: 10px 20px; font-weight: bold; border-radius: 5px; cursor: pointer; display: none;">ଡିଲିଟ୍ କରନ୍ତୁ</button>
+    </div>
+</div>
+
+<!-- OAV-2026 Admin Management Section -->
 <div id="oavAdminSection" style="background: white; padding: 20px; border-radius: 8px; margin-top: 20px; border-top: 4px solid #0044cc; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
     <h3 style="color: #0044cc; margin-top: 0;">OAV-2026 Test Series Administration</h3>
     <p style="color: #666; font-size: 14px;">Manage tests, publish subjects, and add 30-mark MCQ questions for Mathematics, EVS, and English.</p>
@@ -156,6 +203,90 @@ if (!firebase.apps.length) { firebase.initializeApp(firebaseConfig); }
 </div>
 
 <script>
+const mpBooksData = {
+    "Class 1": ["ହସଖୁସି ଭାଗ-୧", "ଗଣିତ"],
+    "Class 2": ["ଝୁଲଣ", "ଗଣିତ"],
+    "Class 3": ["ସାହିତ୍ୟ", "ଗଣିତ", "ପରିବେଶ"],
+    "Class 4": ["ସାହିତ୍ୟ", "ଗଣିତ", "ପରିବେଶ", "English"],
+    "Class 5": ["ସାହିତ୍ୟ", "ଗଣିତ", "ପରିବେଶ", "English"],
+    "Class 6": ["ସାହିତ୍ୟ", "ଗଣିତ", "ଜିଜ୍ଞାସା", "ସାମାଜିକ ବିଜ୍ଞାନ", "English"],
+    "Class 7": ["ସାହିତ୍ୟ ସୁମନ", "ଗଣିତ", "ଜିଜ୍ଞାସା", "ସାମାଜିକ ବିଜ୍ଞାନ", "English"],
+    "Class 8": ["ସାହିତ୍ୟ", "ଗଣିତ", "ଜିଜ୍ଞାସା", "ସାମାଜିକ ବିଜ୍ଞାନ", "English"]
+};
+
+function loadMpBooks() {
+    const cls = document.getElementById("mpClass").value;
+    const bookEl = document.getElementById("mpBook");
+    bookEl.innerHTML = '<option value="">ବହି ବାଛନ୍ତୁ</option>';
+    if (mpBooksData[cls]) {
+        mpBooksData[cls].forEach(b => {
+            bookEl.innerHTML += `<option value="${b}">${b}</option>`;
+        });
+    }
+}
+
+function getFullMpDocId() {
+    const m = document.getElementById("mpMonth").value;
+    const c = document.getElementById("mpClass").value;
+    const b = document.getElementById("mpBook").value;
+    if (!m || !c || !b) return null;
+    return `${m}_${c}_${b}`.replace(/\s+/g, "_");
+}
+
+function checkFullMonthlyPlan() {
+    const docId = getFullMpDocId();
+    const statusEl = document.getElementById("mpStatus");
+    const delBtn = document.getElementById("mpDeleteBtn");
+    if (!docId) return;
+
+    statusEl.innerText = "ଯାଞ୍ଚ ହେଉଛି...";
+    firebase.firestore().collection("monthly_lesson_plans").doc(docId).get().then(doc => {
+        if (doc.exists) {
+            document.getElementById("mpContent").value = doc.data().content || "";
+            statusEl.innerText = "✅ ଏହି ମାସର ପୁରୁଣା ପ୍ଲାନ୍ ମିଳିଲା (ଆପଣ ଏଡିଟ୍ କରିପାରିବେ)";
+            delBtn.style.display = "inline-block";
+        } else {
+            document.getElementById("mpContent").value = "";
+            statusEl.innerText = "🆕 ନୂଆ ମାସିକ ପ୍ଲାନ୍ ଅପଲୋଡ୍ ପାଇଁ ପ୍ରସ୍ତୁତ";
+            delBtn.style.display = "none";
+        }
+    });
+}
+
+function saveFullMonthlyPlan() {
+    const docId = getFullMpDocId();
+    const content = document.getElementById("mpContent").value.trim();
+    if (!docId || !content) {
+        alert("ଦୟାକରି ମାସ, ଶ୍ରେଣୀ, ବହି ଏବଂ ଲେସନ୍ ପ୍ଲାନ୍ ପୂରଣ କରନ୍ତୁ।");
+        return;
+    }
+
+    firebase.firestore().collection("monthly_lesson_plans").doc(docId).set({
+        month: document.getElementById("mpMonth").value,
+        className: document.getElementById("mpClass").value,
+        book: document.getElementById("mpBook").value,
+        content: content,
+        updatedAt: firebase.firestore.FieldValue.serverTimestamp()
+    }).then(() => {
+        alert("ପୂରା ମାସର Lesson Plan ସଫଳତାର ସହିତ ସେଭ୍ ହେଲା!");
+        document.getElementById("mpDeleteBtn").style.display = "inline-block";
+    }).catch(err => {
+        alert("Error: " + err.message);
+    });
+}
+
+function deleteFullMonthlyPlan() {
+    const docId = getFullMpDocId();
+    if (!docId || !confirm("ଆପଣ ନିଶ୍ଚିତ ଯେ ଏହି ମାସର Lesson Plan ଡିଲିଟ୍ କରିବେ?")) return;
+
+    firebase.firestore().collection("monthly_lesson_plans").doc(docId).delete().then(() => {
+        alert("ଡିଲିଟ୍ ହୋଇଗଲା!");
+        document.getElementById("mpContent").value = "";
+        document.getElementById("mpDeleteBtn").style.display = "none";
+        document.getElementById("mpStatus").innerText = "";
+    });
+}
+
 function adminSaveOAVQuestion(e) {
     e.preventDefault();
     let qData = {
@@ -180,6 +311,5 @@ function adminSaveOAVQuestion(e) {
     });
 }
 </script>
-    
 </body>
 </html>
