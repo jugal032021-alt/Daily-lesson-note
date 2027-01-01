@@ -443,6 +443,82 @@ window.MathJax = {
     </div>
 
     <div id="resultArea" style="margin-top: 15px;"></div>
+    <!-- MONTHLY DAY-WISE LESSON PLAN SECTION -->
+    <div class="daily-note-title" style="margin-top: 28px;">
+        <i class="fa-solid fa-calendar-days"></i>
+        MONTHLY LESSON PLAN (DAY-WISE)
+    </div>
+
+    <div class="search-section" style="margin-top: 0;">
+        <div class="search-grid">
+            <div class="search-group">
+                <label>ମାସ ଚୟନ କରନ୍ତୁ (Month):</label>
+                <input type="month" id="monthlyPlanMonth">
+            </div>
+            <div class="search-group">
+                <label>ଶ୍ରେଣୀ ଚୟନ କରନ୍ତୁ (Class):</label>
+                <select id="monthlyPlanClass" onchange="loadMonthlyPlanBooks()">
+                    <option value="">ଶ୍ରେଣୀ ଚୟନ କରନ୍ତୁ</option>
+                    <option value="Class 1">Class 1</option>
+                    <option value="Class 2">Class 2</option>
+                    <option value="Class 3">Class 3</option>
+                    <option value="Class 4">Class 4</option>
+                    <option value="Class 5">Class 5</option>
+                    <option value="Class 6">Class 6</option>
+                    <option value="Class 7">Class 7</option>
+                    <option value="Class 8">Class 8</option>
+                </select>
+            </div>
+            <div class="search-group">
+                <label>ବହି ବାଛନ୍ତୁ (Book):</label>
+                <select id="monthlyPlanBook">
+                    <option value="">ପ୍ରଥମେ ଶ୍ରେଣୀ ବାଛନ୍ତୁ</option>
+                </select>
+            </div>
+        </div>
+
+        <div style="width: 100%; display: flex; justify-content: flex-end; margin-top: 15px;">
+            <button class="search-btn" onclick="openMonthlyLessonPage()" style="width: auto !important; min-width: 200px !important; margin: 0 !important;">
+                <i class="fa-solid fa-magnifying-glass"></i> ଖୋଜନ୍ତୁ (Search)
+            </button>
+        </div>
+    </div>
+
+    <script>
+        const homeMpBooks = {
+            "Class 1": ["ହସଖୁସି ଭାଗ-୧", "ଗଣିତ"],
+            "Class 2": ["ଝୁଲଣ", "ଗଣିତ"],
+            "Class 3": ["ସାହିତ୍ୟ", "ଗଣିତ", "ପରିବେଶ"],
+            "Class 4": ["ସାହିତ୍ୟ", "ଗଣିତ", "ପରିବେଶ", "English"],
+            "Class 5": ["ସାହିତ୍ୟ", "ଗଣିତ", "ପରିବେଶ", "English"],
+            "Class 6": ["ସାହିତ୍ୟ", "ଗଣିତ", "ଜିଜ୍ଞାସା", "ସାମାଜିକ ବିଜ୍ଞାନ", "English"],
+            "Class 7": ["ସାହିତ୍ୟ ସୁମନ", "ଗଣିତ", "ଜିଜ୍ଞାସା", "ସାମାଜିକ ବିଜ୍ଞାନ", "English"],
+            "Class 8": ["ସାହିତ୍ୟ", "ଗଣିତ", "ଜିଜ୍ଞାସା", "ସାମାଜିକ ବିଜ୍ଞାନ", "English"]
+        };
+
+        function loadMonthlyPlanBooks() {
+            const cls = document.getElementById("monthlyPlanClass").value;
+            const bookEl = document.getElementById("monthlyPlanBook");
+            bookEl.innerHTML = '<option value="">ବହି ବାଛନ୍ତୁ</option>';
+            if (homeMpBooks[cls]) {
+                homeMpBooks[cls].forEach(b => {
+                    bookEl.innerHTML += `<option value="${b}">${b}</option>`;
+                });
+            }
+        }
+
+        function openMonthlyLessonPage() {
+            const month = document.getElementById("monthlyPlanMonth").value;
+            const cls = document.getElementById("monthlyPlanClass").value;
+            const book = document.getElementById("monthlyPlanBook").value;
+
+            if (!month || !cls || !book) {
+                alert("ଦୟାକରି ମାସ, ଶ୍ରେଣୀ ଏବଂ ବହି ବାଛନ୍ତୁ।");
+                return;
+            }
+            window.location.href = `monthly-plan.html?month=${encodeURIComponent(month)}&class=${encodeURIComponent(cls)}&book=${encodeURIComponent(book)}`;
+        }
+    </script>
 
         <!-- CARDS GRID -->
 <div class="cards-grid">
